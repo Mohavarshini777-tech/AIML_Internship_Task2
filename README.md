@@ -65,6 +65,50 @@ Standardized:
 Saved at:  
 `outputs/cleaned_titanic.csv`
 
+# 🚢 Task 2 – Exploratory Data Analysis (EDA)
+
+This task focuses on performing Exploratory Data Analysis on the Titanic dataset to understand patterns, distributions, correlations, and data structure before modeling.
+
 ---
 
-## 📁 Project Structure
+## 📌 Steps Performed
+- Imported data and inspected basic structure
+- Generated summary statistics (numerical & categorical)
+- Checked missing values
+- Plotted histograms for distributions
+- Used boxplots to detect outliers
+- Created countplots for categorical features
+- Computed correlation matrix & heatmap
+- Generated pairplot for feature relationships
+- Wrote insights based on visual analysis
+
+---
+
+## 📊 Key Insights
+- **Fare** is highly right-skewed; contains outliers  
+- **Age** has a few outliers  
+- More **males** than females on the ship  
+- Most passengers belonged to **3rd class**  
+- Higher survival rates for **females** and **1st class** passengers  
+- **Pclass** and **Fare** show strong negative correlation  
+
+---
+
+## 🛠 Tools Used
+- Python  
+- Pandas  
+- NumPy  
+- Matplotlib  
+- Seaborn  
+
+---
+
+## 📁 Files Included
+- `notebooks/Task2_EDA.ipynb`
+- `data/titanic.csv`
+
+---
+
+## ✨ Author
+Moha Varshini – Elevate Labs ML Internship
+
